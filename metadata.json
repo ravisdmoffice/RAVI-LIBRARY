@@ -1,0 +1,6 @@
+{
+  "name": "Library Admin",
+  "description": "Comprehensive Library Admin app for managing student seats, fee collections, and overdue notifications effectively.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
